@@ -1,0 +1,45 @@
+.calculator {
+  width: 370px;
+  margin: 40px auto;
+  background: #e84ec1;
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 4px 16px rgba(250, 84, 203, 0.952);
+  border: 2px solid #f06ea8;
+}
+.display {
+  background: #fff;
+  color: #222;
+  font-size: 1.7em;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  min-height: 44px;
+  font-family: 'Consolas', 'Courier New', monospace;
+  text-align: right;
+}
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 7px;
+}
+.calc-btn {
+  background: #f8c3dd;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 18px 0;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+  font-family: 'Consolas', 'Courier New', monospace;
+}
+.calc-btn:hover {
+  background: #666;
+}
+/* Agrega al final de calculator.css */
+.display div {
+  margin-top: 4px;
+  color: #1d3092;
+  font-size: 0.9em;
+}
